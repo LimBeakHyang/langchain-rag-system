@@ -1,0 +1,12 @@
+# 가상 환경 폴더 제외 (용량이 매우 크고 컴퓨터마다 환경이 다름)
+.venv/
+*/.venv/
+
+# API 키 및 보안 파일 제외 (GitHub에 올라가면 해킹 위험이 있음)
+.streamlit/secrets.toml
+.env
+*/.streamlit/secrets.toml
+
+# 파이썬 캐시 파일 제외
+__pycache__/
+*.pyc
