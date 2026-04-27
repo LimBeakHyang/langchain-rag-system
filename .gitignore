@@ -10,3 +10,7 @@
 # 파이썬 캐시 파일 제외
 __pycache__/
 *.pyc
+
+# Local vector database outputs
+chroma_data/
+crm_chroma_data/
